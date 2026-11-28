@@ -1,0 +1,16 @@
+:root {
+  --primary: #172554;
+  --secondary: #4338ca;
+  --accent: #06b6d4;
+  --ok: #10b981;
+  --warn: #f59e0b;
+  --no: #ef4444;
+  --bg: #f4f6fc;
+  --card: #fff;
+  --tx: #172554;
+  --muted: #5f6b8a;
+  --line: #e3e7f4;
+  --shadow: 0 8px 28px rgba(23, 37, 84, 0.1);
+  --side: 260px;
+  --r: 18px;
+}
