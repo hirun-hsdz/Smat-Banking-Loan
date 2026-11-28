@@ -14,3 +14,26 @@
   --side: 260px;
   --r: 18px;
 }
+[data-theme="dark"] {
+  --bg: #0b1226;
+  --card: #141d3a;
+  --tx: #eaeefc;
+  --muted: #9aa6cc;
+  --line: #26325c;
+  --shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--tx);
+  font:
+    14px/1.55 Inter,
+    system-ui,
+    sans-serif;
+}
