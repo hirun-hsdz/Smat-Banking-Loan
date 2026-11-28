@@ -2,14 +2,46 @@
 <html lang="en" data-theme="light">
 
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SMARTBANK – Loan Management</title>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SMARTBANK – Loan Management</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    
+
+    <section id="login" class="login">
+        <div class="login-card glass">
+            <div class="login-brand">🏦 <b>SMARTBANK</b></div>
+            <p class="tagline">Smarter Loans. Brighter Futures.</p>
+            <form id="loginForm" novalidate>
+                <div class="field"><label for="lUser">Username / Email</label><input id="lUser" autocomplete="username">
+                </div>
+                <div class="field"><label for="lPass">Password</label>
+                    <div class="pw"><input id="lPass" type="password" autocomplete="current-password"><button
+                            type="button" class="mini" data-act="togglePw"
+                            aria-label="Show or hide password">Show</button></div>
+                </div>
+                <p class="err" id="lErr" role="alert"></p>
+                <label class="check"><input type="checkbox" id="lRemember"> Remember me</label>
+                <button class="btn big">Login</button>
+                <button type="button" class="link" data-act="forgot">Forgot password?</button>
+            </form>
+            <div class="demo-creds"><b>Demo accounts</b> (tap to fill)
+                <button type="button" class="mini" data-act="fillDemo" data-u="admin"
+                    data-p="Admin@123">Administrator</button>
+                <button type="button" class="mini" data-act="fillDemo" data-u="officer" data-p="Officer@123">Loan
+                    Officer</button>
+                <button type="button" class="mini" data-act="fillDemo" data-u="customer"
+                    data-p="Customer@123">Customer</button>
+                <small>Frontend-only login is a demonstration. It is not secure authentication: anyone can read these
+                    passwords
+                    in script.js.</small>
+            </div>
+        </div>
+    </section>
+
 </body>
+
 </html>
