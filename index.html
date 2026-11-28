@@ -42,6 +42,44 @@
         </div>
     </section>
 
+    <div id="app" class="app" hidden>
+        <aside id="sidebar" class="sidebar" aria-label="Sidebar">
+            <div class="side-brand"><span id="brandLogo"></span><b id="brandName">SMARTBANK</b></div>
+            <nav id="nav"></nav>
+        </aside>
+        <div class="overlay" id="overlay" data-act="toggleSidebar"></div>
+        <div class="main">
+            <header class="topbar">
+                <button class="icon-btn" data-act="toggleSidebar" aria-label="Toggle sidebar">☰</button>
+                <span class="top-logo" id="topLogo">🏦 SMARTBANK</span>
+                <form id="searchForm" class="gsearch" role="search"><input id="gq"
+                        placeholder="Search customers, loans, applications…" aria-label="Global search"></form>
+                <span class="date" id="today"></span>
+                <button class="icon-btn bell" data-act="bell" aria-label="Notifications">🔔<i id="bellCount"
+                        hidden>0</i></button>
+                <button class="icon-btn" data-act="theme" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+                <div class="profile"><button class="prof-btn" data-act="profile" id="profBtn"
+                        aria-haspopup="true"></button>
+                    <div class="menu" id="profMenu" hidden>
+                        <div id="profInfo"></div><a href="#settings" data-act="profile">Settings</a><button
+                            data-act="logout">Logout</button>
+                    </div>
+                </div>
+            </header>
+            <main id="content" tabindex="-1"></main>
+        </div>
+    </div>
+
+    <dialog id="dlg"><button class="x" data-act="closeModal" aria-label="Close">✕</button>
+        <div id="dlgBody"></div>
+    </dialog>
+    <div id="busy" class="busy" hidden>
+        <div class="spin"></div>
+    </div>
+    <div id="toasts" class="toasts" role="status"></div>
+    <div id="printArea"></div>
+    <script src="script.js"></script>
+
 </body>
 
 </html>
